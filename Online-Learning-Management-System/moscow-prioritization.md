@@ -1,13 +1,13 @@
-MoSCoW Prioritization – LMS
+MoSCoW Prioritization – Online Learning Management System
 
-MoSCoW is a prioritization technique used to decide which features are most important for the project.
+MoSCoW is a prioritization technique used to identify the importance of project requirements.
 
 1. Must Have
 
-These features are essential for the initial release.
+These features are essential for the first release.
 
-Student and Instructor Registration
-Login Functionality
+Student Registration and Login
+Instructor Login
 Course Creation
 Course Enrollment
 Study Material Upload
@@ -29,6 +29,12 @@ Performance Reports
 
 These features are not included in the current release.
 
+Live Video Classes
+Online Payment Integration
+AI-Based Personalized Learning
+Conclusion
+
+MoSCoW prioritization helps the team focus on essential features first and complete the initial LMS release efficiently.
 Live Video Classes
 Online Payment Integration
 AI-Based Personalized Learning
